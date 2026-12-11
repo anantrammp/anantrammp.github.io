@@ -21,4 +21,4 @@ Most chapters have accompanying Powerpoint slides available. Some chapters have 
 
 [Link to all slides](https://drive.google.com/drive/folders/1K8SuoAASApZ3cMQsEk9dJgxbgPB_WHBr)
 
-[Link to all audio slides](https://drive.google.com/open?id=1gKA1LixQyXUMaHT-xoUqBRwcSZOFRVwm&usp=drive_fs)
+
